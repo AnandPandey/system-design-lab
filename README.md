@@ -1,6 +1,10 @@
-![system-design-mastery](assets/banner.svg)
+# System Design Mastery
 
-[![CI](https://github.com/mannietech15/system-design-mastery/actions/workflows/ci.yml/badge.svg)](https://github.com/mannietech15/system-design-mastery/actions/workflows/ci.yml)
+![System Design Mastery, maintained by Manish Tiwari](assets/banner.svg)
+
+**Maintained by [Manish Tiwari](https://github.com/manishtiwari2)**
+
+[![CI](https://github.com/manishtiwari2/system-design-mastery/actions/workflows/ci.yml/badge.svg)](https://github.com/manishtiwari2/system-design-mastery/actions/workflows/ci.yml)
 
 **Most system design resources tell you how things work. This one lets you run them.**
 
@@ -162,9 +166,14 @@ The best way to learn any chapter: change one constant in `demo.py`, predict the
 
 Corrections, new chapters and translations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: every chapter follows the same structure, and CI checks that README output matches a real run.
 
-Questions, ideas or something you built on a chapter? Start a thread in [Discussions](https://github.com/mannietech15/system-design-mastery/discussions). Found a wrong number or a broken demo? [Open an issue](https://github.com/mannietech15/system-design-mastery/issues).
+Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](https://github.com/manishtiwari2) through his GitHub profile. Contributions can be submitted as pull requests to [this repository](https://github.com/manishtiwari2/system-design-mastery).
 
-## Contributors
+## Maintainer and credits
+
+[Manish Tiwari](https://github.com/manishtiwari2) owns and maintains this edition of System Design Mastery. It builds on the [original MIT-licensed project](https://github.com/mannietech15/system-design-mastery) by Mannie (Manasseh) and its contributors.
+
+<details>
+<summary>Original project contributors</summary>
 
 <p align="left">
   <a href="https://github.com/mannietech15"><img src="assets/contributors/mannietech15.svg" width="136" alt="Manasseh"></a>
@@ -221,6 +230,8 @@ Questions, ideas or something you built on a chapter? Start a thread in [Discuss
   <a href="https://github.com/rajvveer"><img src="assets/contributors/rajvveer.svg" width="136" alt="Rajveer Shekhawat"></a>
   <a href="https://github.com/manishtiwari2"><img src="assets/contributors/manishtiwari2.svg" width="136" alt="Manish Tiwari"></a>
 </p>
+
+</details>
 
 If this repo helped a concept click, a star helps the next learner find it.
 

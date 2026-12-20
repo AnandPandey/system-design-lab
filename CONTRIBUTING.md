@@ -1,6 +1,6 @@
 # Contributing to system-design-mastery
 
-Thank you for helping make system design practical and runnable. Every chapter in this repo follows a strict, simple format so readers always know what to expect.
+Thank you for helping make system design practical and runnable. Manish Tiwari maintains this edition. Every chapter follows a consistent format so readers know what to expect.
 Please read the short [code of conduct](CODE_OF_CONDUCT.md) too.
 
 ## Core rules
