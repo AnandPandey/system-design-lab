@@ -1,4 +1,8 @@
-![system-design-mastery](assets/banner.svg)
+# System Design Mastery
+
+![System Design Mastery, maintained by Manish Tiwari](assets/banner.svg)
+
+**Maintained by [Manish Tiwari](https://github.com/manishtiwari2)**
 
 [![CI](https://github.com/mannietech15/system-design-mastery/actions/workflows/ci.yml/badge.svg)](https://github.com/mannietech15/system-design-mastery/actions/workflows/ci.yml)
 
