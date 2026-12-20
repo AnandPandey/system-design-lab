@@ -107,7 +107,9 @@ class StoreTest(unittest.TestCase):
         store = self.reopen(store)
         self.assertIn(store.data, ({"k": "old"}, {"k": "new"}))  # its outcome was never known
         store.set("other", "x")
-        self.assertEqual(self.reopen(store).data["other"], "x")
+        store = self.reopen(store)
+        self.assertEqual(store.data["other"], "x")
+        store.close()
 
     def test_damage_in_the_middle_refuses_to_start_and_deletes_nothing(self) -> None:
         store = KeyValueStore(self.dir, sync=False)
@@ -207,7 +209,9 @@ class StoreTest(unittest.TestCase):
         with mock.patch.object(write_ahead_log.os, "replace", side_effect=OSError("crash")):
             with self.assertRaises(OSError):
                 store.checkpoint()
-        self.assertEqual(self.reopen(store).data, {"a": "1", "b": "2"})
+        store = self.reopen(store)
+        self.assertEqual(store.data, {"a": "1", "b": "2"})
+        store.close()
 
     def test_fsync_directory_runs_on_a_real_folder(self) -> None:
         write_ahead_log.fsync_directory(self.dir)  # must not raise on Linux, macOS or Windows
