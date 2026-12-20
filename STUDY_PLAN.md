@@ -65,7 +65,7 @@ After each mock interview, complete the [self-review checklist](interviews/READM
 - [ ] [27 Database Indexes](27-database-indexes/): what an index costs to read and to keep, why random IDs hurt a B-tree, and how an LSM tree avoids it. It uses chapter 02's cache and chapter 08's Bloom filter.
 - [ ] [28 Transactions and Isolation](28-transactions-and-isolation/): why a transaction alone doesn't stop a double booking, and what each isolation level misses. Then reread the [payment system mock interview](interviews/05-payment-system.md), which uses it. New chapters are added to this list as they're published.
 - [ ] The [news feed mock interview](interviews/11-news-feed.md), now that chapter 26 is done, then [Design 04: news feed](designs/04-news-feed/): "design Twitter's timeline" run three ways, push, pull and the hybrid, on the same traffic. Change one constant and watch the cost move between writes and reads.
-- [ ] The full quiz, a few times: `python quiz.py` asks 10 random questions across all chapters.
+- [ ] Run the full quiz with `python quiz.py all`, or practice 10 random questions at a time with `python quiz.py`.
 - [ ] The second challenge in every chapter where you only did one.
 - [ ] The night before your interview: [CHEATSHEET.md](CHEATSHEET.md), then [NUMBERS.md](NUMBERS.md).
 
