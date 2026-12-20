@@ -37,7 +37,7 @@ No Python on this machine? Open the repo in your browser instead, with Python re
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/manishtiwari2/system-design-mastery)
 
-Then run `cd 03-consistent-hashing && python demo.py` in its terminal.
+Then run `python learn.py demo 03` in its terminal.
 
 **Have an hour?** [START_HERE.md](START_HERE.md) is a guided first hour: four demos, and a question to answer before each one, so you find out what you actually expected.
 
