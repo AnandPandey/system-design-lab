@@ -1,0 +1,27 @@
+"""Regression tests for the root lesson runner."""
+
+from __future__ import annotations
+
+import contextlib
+import io
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import learn  # noqa: E402
+
+
+class LearnTest(unittest.TestCase):
+    def test_chapter_and_design_ids_resolve_separately(self) -> None:
+        available = learn.lessons()
+        self.assertEqual(learn.resolve_lesson("3", available), ROOT / "03-consistent-hashing")
+        self.assertEqual(learn.resolve_lesson("designs/01", available),
+                         ROOT / "designs" / "01-url-shortener")
+        self.assertEqual(learn.resolve_lesson("03-consistent-hashing", available),
+                         ROOT / "03-consistent-hashing")
+
+if __name__ == "__main__":
+    unittest.main()
