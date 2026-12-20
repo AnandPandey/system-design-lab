@@ -73,12 +73,12 @@ Short on time? The README's [How to study](README.md#how-to-study) section has a
 
 ## Flashcards
 
-[`flashcards/system-design-mastery.tsv`](flashcards/system-design-mastery.tsv) holds all 224 interview questions from the chapters as an [Anki](https://apps.ankiweb.net/) deck. Anki is a free flashcard app that shows you each card again just before you'd forget it, which is a technique called **spaced repetition**. Each card has the question on the front and the answer hint on the back, plus the follow-up you'll likely get next.
+[`flashcards/system-design-lab.tsv`](flashcards/system-design-lab.tsv) holds all 224 interview questions from the chapters as an [Anki](https://apps.ankiweb.net/) deck. Anki is a free flashcard app that shows you each card again just before you'd forget it, which is a technique called **spaced repetition**. Each card has the question on the front and the answer hint on the back, plus the follow-up you'll likely get next.
 
 To import it:
 
 1. Download the file: open it on GitHub, then click the download button (Download raw file).
-2. In Anki (version 2.1.54 or later), choose **File**, then **Import**, and pick the file. The file tells Anki its layout, so the deck ("System Design Mastery"), the columns and the tags are filled in for you. Click **Import**.
+2. In Anki (version 2.1.54 or later), choose **File**, then **Import**, and pick the file. The file tells Anki its layout, so the deck ("System Design Lab"), the columns and the tags are filled in for you. Click **Import**.
 
 Every card is tagged with its chapter (`ch01` to `ch28`). To study only this week's chapters, use Anki's **Custom Study** with those tags, or make a filtered deck from a search such as `tag:ch03 or tag:ch12`.
 

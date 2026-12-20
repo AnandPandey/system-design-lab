@@ -179,7 +179,7 @@ scene.append(f'<rect width="{W}" height="{H}" rx="18" fill="{INK}"/>')
 scene.append(f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="17" fill="none" '
              f'stroke="{LINE}" stroke-width="2"/>')
 scene.append(f'<text class="title" x="54" y="104" font-size="60" letter-spacing="-1" '
-             f'fill="{TEXT}">system-design-mastery</text>')
+             f'fill="{TEXT}">system-design-lab</text>')
 scene.append(f'<rect x="58" y="124" width="96" height="5" fill="{AMBER}"/>')
 scene.append(f'<text x="58" y="166" font-size="23" fill="{TEXT}">'
              'Learn system design by running it.</text>')
@@ -329,10 +329,10 @@ for start, end, text in events:
 
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" '
        f'viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
-       'aria-label="System Design Mastery, maintained by Manish Tiwari. An animated '
+       'aria-label="System Design Lab, maintained by Manish Tiwari. An animated '
        'system built from the chapters: clients, a rate limiter, a load balancer, API servers, '
        'an LRU cache, a sharded hash ring, and a queue with a worker.">',
-       "<title>system-design-mastery</title>",
+       "<title>system-design-lab</title>",
        "<style>" + base_css + "".join(css) + "</style>"]
 svg += scene + body + ["</svg>"]
 OUT = Path(__file__).resolve().parent.parent / "assets" / "banner.svg"

@@ -1,6 +1,6 @@
 {
   // Used by GitHub Codespaces (the "Open in GitHub Codespaces" button in the README).
   // A plain Python image and nothing else: the repo needs no packages, so there is no setup step.
-  "name": "system-design-mastery",
+  "name": "system-design-lab",
   "image": "mcr.microsoft.com/devcontainers/python:1-3.13"
 }

@@ -1,10 +1,10 @@
-# System Design Mastery
+# System Design Lab
 
-![System Design Mastery, maintained by Manish Tiwari](assets/banner.svg)
+![System Design Lab, maintained by Manish Tiwari](assets/banner.svg)
 
 **Maintained by [Manish Tiwari](https://github.com/manishtiwari2)**
 
-[![CI](https://github.com/manishtiwari2/system-design-mastery/actions/workflows/ci.yml/badge.svg)](https://github.com/manishtiwari2/system-design-mastery/actions/workflows/ci.yml)
+[![CI](https://github.com/manishtiwari2/system-design-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/manishtiwari2/system-design-lab/actions/workflows/ci.yml)
 
 **Most system design resources tell you how things work. This one lets you run them.**
 
@@ -23,8 +23,8 @@
 [First-hour guide](START_HERE.md) · [4-week study plan](STUDY_PLAN.md) · [Mock interviews](interviews/) · [End-to-end designs](designs/) · [Cheat sheet](CHEATSHEET.md)
 
 ```bash
-git clone https://github.com/manishtiwari2/system-design-mastery.git
-cd system-design-mastery
+git clone https://github.com/manishtiwari2/system-design-lab.git
+cd system-design-lab
 python learn.py demo 03     # watch consistent hashing in action
 python learn.py test 03     # run the chapter tests
 ```
@@ -35,7 +35,7 @@ That's chapter 03's real output: adding a server moves 80% of keys with `hash % 
 
 No Python on this machine? Open the repo in your browser instead, with Python ready (needs a GitHub account):
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/manishtiwari2/system-design-mastery)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/manishtiwari2/system-design-lab)
 
 Then run `python learn.py demo 03` in its terminal.
 
@@ -196,11 +196,11 @@ The best way to learn any chapter: change one constant in `demo.py`, predict the
 
 Corrections, new chapters and translations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: every chapter follows the same structure, and CI checks that README output matches a real run.
 
-Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](https://github.com/manishtiwari2) through his GitHub profile. Contributions can be submitted as pull requests to [this repository](https://github.com/manishtiwari2/system-design-mastery).
+Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](https://github.com/manishtiwari2) through his GitHub profile. Contributions can be submitted as pull requests to [this repository](https://github.com/manishtiwari2/system-design-lab).
 
 ## Maintainer and credits
 
-[Manish Tiwari](https://github.com/manishtiwari2) owns and maintains this edition of System Design Mastery. It builds on the [original MIT-licensed project](https://github.com/mannietech15/system-design-mastery) by Mannie (Manasseh) and its contributors.
+[Manish Tiwari](https://github.com/manishtiwari2) owns and maintains System Design Lab. It builds on the [original MIT-licensed System Design Mastery project](https://github.com/mannietech15/system-design-mastery) by Mannie (Manasseh) and its contributors.
 
 <details>
 <summary>Original project contributors</summary>

@@ -1,4 +1,4 @@
-# Contributing to system-design-mastery
+# Contributing to System Design Lab
 
 Thank you for helping make system design practical and runnable. Manish Tiwari maintains this edition. Every chapter follows a consistent format so readers know what to expect.
 Please read the short [code of conduct](CODE_OF_CONDUCT.md) too.
@@ -66,7 +66,7 @@ Keep fills flat (no gradients, glows or shadows), and keep text at 14px or large
 
 Each chapter's animated terminal recording (`assets/demos/NN-chapter-name.svg`) is generated from a real run by `python scripts/make_terminal_svg.py`. Regenerate it whenever a demo's output changes: CI checks it with `--check`.
 
-The Anki flashcard deck (`flashcards/system-design-mastery.tsv`) is generated from every chapter's "Interview angle" by `python scripts/make_flashcards.py`. Run it whenever you add or edit an interview question: a test fails if the deck and the READMEs differ.
+The Anki flashcard deck (`flashcards/system-design-lab.tsv`) is generated from every chapter's "Interview angle" by `python scripts/make_flashcards.py`. Run it whenever you add or edit an interview question: a test fails if the deck and the READMEs differ.
 
 Every chapter's "Predict, then run" section holds experiments: change one line of `demo.py`, then compare with the hidden answer. Each answer has a marker, `<!-- predict: OLD => NEW -->`, followed by a ```` ```text ```` block of lines copied from a real run of the changed demo. `python scripts/check_predictions.py` makes each change in memory, runs the demo and fails if a quoted line is missing, so run it after changing a demo's output. `OLD` must appear exactly once in `demo.py`, and the demo's printed sentences must stay true for every experiment (derive labels from constants, and make claims conditional).
 
