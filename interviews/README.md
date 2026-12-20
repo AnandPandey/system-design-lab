@@ -37,3 +37,17 @@ Every walkthrough follows the structure interviewers expect, with a rough time b
 | Wrap-up: bottlenecks and trade-offs | 5 | You know your design's weaknesses |
 
 The numbers in the estimates are **assumptions stated out loud**, which is what interviewers want. The arithmetic is real; change an assumption and redo it.
+
+## Review your answer
+
+After each timed attempt, use this checklist to identify what to practice next. Repeat the same prompt after reviewing the relevant chapters.
+
+- [ ] I clarified the core use cases, expected load, latency and availability requirements.
+- [ ] I stated my assumptions and derived request rates, storage and traffic estimates.
+- [ ] I defined the public APIs, key data entities and access patterns.
+- [ ] I traced a typical read and write through my architecture, including where data is persisted.
+- [ ] I explained at least two design trade-offs and how the system behaves during a dependency failure.
+- [ ] I covered relevant security, consistency, observability and scaling requirements.
+- [ ] I answered the follow-up questions without relying on the walkthrough.
+
+Use [Capacity Estimation](../26-capacity-estimation/) and [NUMBERS.md](../NUMBERS.md) to review estimates. For a failed deep dive, run the related chapter's demo and explain the result aloud before retrying the interview.

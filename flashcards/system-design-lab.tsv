@@ -1,6 +1,6 @@
 #separator:Tab
 #html:true
-#deck:System Design Mastery
+#deck:System Design Lab
 #columns:Front	Back	Tags
 #tags column:3
 <small>01 · Rate Limiter</small><br>Design a rate limiter for a public API.	Ask first: limit per user, per API key, or per IP? Are bursts OK? Pick token bucket vs. sliding window from the answers. Store state in a shared, fast store (Redis) and return 429 + <code>Retry-After</code>.<br><br><b>Likely follow-up:</b> where does the limiter live: API gateway, middleware, or each service?	ch01 rate-limiter

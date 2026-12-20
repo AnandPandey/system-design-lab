@@ -7,11 +7,11 @@ Guessing first is the point. A number you predicted and got wrong is one you'll 
 All you need is Python 3.11 or newer, and nothing to install:
 
 ```bash
-git clone https://github.com/manishtiwari2/system-design-mastery.git
-cd system-design-mastery
+git clone https://github.com/manishtiwari2/system-design-lab.git
+cd system-design-lab
 ```
 
-No Python here? Open the repo in [GitHub Codespaces](https://codespaces.new/manishtiwari2/system-design-mastery) and use its terminal.
+No Python here? Open the repo in [GitHub Codespaces](https://codespaces.new/manishtiwari2/system-design-lab) and use its terminal.
 
 ## Stop 1: adding a server (10 minutes)
 

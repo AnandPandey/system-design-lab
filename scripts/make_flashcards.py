@@ -1,7 +1,7 @@
 """Turn every chapter's "Interview angle" questions into one Anki flashcard deck.
 
 Usage (from the repo root):
-    python scripts/make_flashcards.py           # write flashcards/system-design-mastery.tsv
+    python scripts/make_flashcards.py           # write flashcards/system-design-lab.tsv
     python scripts/make_flashcards.py --check   # fail if the committed deck is out of date
 
 The chapter READMEs are the single source of truth: each numbered item in "## Interview
@@ -22,11 +22,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "flashcards" / "system-design-mastery.tsv"
+OUT = ROOT / "flashcards" / "system-design-lab.tsv"
 HEADERS = [
     "#separator:Tab",
     "#html:true",
-    "#deck:System Design Mastery",
+    "#deck:System Design Lab",
     "#columns:Front\tBack\tTags",
     "#tags column:3",
 ]

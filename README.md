@@ -1,10 +1,10 @@
-# System Design Mastery
+# System Design Lab
 
-![System Design Mastery, maintained by Manish Tiwari](assets/banner.svg)
+![System Design Lab, maintained by Manish Tiwari](assets/banner.svg)
 
 **Maintained by [Manish Tiwari](https://github.com/manishtiwari2)**
 
-[![CI](https://github.com/manishtiwari2/system-design-mastery/actions/workflows/ci.yml/badge.svg)](https://github.com/manishtiwari2/system-design-mastery/actions/workflows/ci.yml)
+[![CI](https://github.com/manishtiwari2/system-design-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/manishtiwari2/system-design-lab/actions/workflows/ci.yml)
 
 **Most system design resources tell you how things work. This one lets you run them.**
 
@@ -23,8 +23,8 @@
 [First-hour guide](START_HERE.md) · [4-week study plan](STUDY_PLAN.md) · [Mock interviews](interviews/) · [End-to-end designs](designs/) · [Cheat sheet](CHEATSHEET.md)
 
 ```bash
-git clone https://github.com/manishtiwari2/system-design-mastery.git
-cd system-design-mastery
+git clone https://github.com/manishtiwari2/system-design-lab.git
+cd system-design-lab
 python learn.py demo 03     # watch consistent hashing in action
 python learn.py test 03     # run the chapter tests
 ```
@@ -35,7 +35,7 @@ That's chapter 03's real output: adding a server moves 80% of keys with `hash % 
 
 No Python on this machine? Open the repo in your browser instead, with Python ready (needs a GitHub account):
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/manishtiwari2/system-design-mastery)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/manishtiwari2/system-design-lab)
 
 Then run `python learn.py demo 03` in its terminal.
 
@@ -121,7 +121,19 @@ You can also run `python demo.py` and `python -m unittest` directly inside any c
 
 Each prompt has a **full 45-minute mock interview** in [`interviews/`](interviews/): clarifying questions, estimates, API, architecture, deep dives that cite the chapter demos, follow-ups, and the red flags interviewers notice.
 
-**Then run the whole design, not just its parts.** [Design 01: URL shortener](designs/01-url-shortener/) imports chapters 01, 02, 03 and 05 and wires them into one service. Its demo sends 100,000 redirects through it (85% never reach the database), adds a cache server mid-traffic (database reads rise 51% with a hash ring and 179% with `hash % N`), and lets a scraper guess 10,000 codes (it finds 0, and the rate limiter lets only 69 reach the database). [Design 02: chat app](designs/02-chat-app/) runs the three traps of a chat app: server clocks 80 ms apart put 11.6% of replies above their question (sequence numbers: 0), retries on a lossy network store 495 duplicates without a `client_message_id` (0 with one), and 100 crash-prone phones still show every message once, in order. [Design 03: payment system](designs/03-payment-system/) charges 2,000 orders through lost replies and crashing workers: 525 orders are charged more than once without idempotency keys, 188 with keys at the API alone, and 0 when the same key goes all the way to the card provider. Calling a provider timeout a failure charges 93 customers for failed orders, and nightly reconciliation finds and refunds every extra charge. [Design 04: news feed](designs/04-news-feed/) runs the same traffic through push, pull and a hybrid: pushing every post to every follower falls 158 s behind because of a few celebrities, pulling reads 25.5 post lists per timeline, and the hybrid has no lag with 10% of push's writes and 49% of pull's reads. All three show 10,000 of 10,000 users the same timeline. [Design 05: a key-value store you can't break](designs/05-kv-store/) puts a hash ring in front of three Raft groups, then attacks it: 50 seeded runs of crashes and partitions, and a linearizability checker that asks whether one plain dict could have given every answer the clients saw. The store passes 50 of 50. Switch on reads from a leader's own copy and 29 runs fail; switch off retry dedupe and 9 fail, each with a proof of at most 3 requests. More designs are coming; see [`designs/`](designs/).
+### End-to-end designs
+
+Combine the chapter implementations into complete services and observe their behavior under simulated traffic and failures. See [all designs](designs/) for the architecture, code and experiments.
+
+| Design | Run from the root | Highlight |
+|---|---|---|
+| [URL shortener](designs/01-url-shortener/) | `python learn.py demo designs/01` | 85% of 100,000 redirects avoid the database |
+| [Chat app](designs/02-chat-app/) | `python learn.py demo designs/02` | Sequence numbers and message IDs eliminate misordering and duplicates in the simulation |
+| [Payment system](designs/03-payment-system/) | `python learn.py demo designs/03` | End-to-end idempotency eliminates duplicate charges across 2,000 orders |
+| [News feed](designs/04-news-feed/) | `python learn.py demo designs/04` | Hybrid fan-out uses 10% of push writes and 49% of pull reads |
+| [Key-value store](designs/05-kv-store/) | `python learn.py demo designs/05` | A Raft-backed store passes all 50 seeded linearizability checks during faults |
+
+### Mock interview topics
 
 | When the interviewer says... | Read | What you'll be able to discuss |
 |---|---|---|
@@ -184,11 +196,11 @@ The best way to learn any chapter: change one constant in `demo.py`, predict the
 
 Corrections, new chapters and translations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: every chapter follows the same structure, and CI checks that README output matches a real run.
 
-Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](https://github.com/manishtiwari2) through his GitHub profile. Contributions can be submitted as pull requests to [this repository](https://github.com/manishtiwari2/system-design-mastery).
+Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](https://github.com/manishtiwari2) through his GitHub profile. Contributions can be submitted as pull requests to [this repository](https://github.com/manishtiwari2/system-design-lab).
 
 ## Maintainer and credits
 
-[Manish Tiwari](https://github.com/manishtiwari2) owns and maintains this edition of System Design Mastery. It builds on the [original MIT-licensed project](https://github.com/mannietech15/system-design-mastery) by Mannie (Manasseh) and its contributors.
+[Manish Tiwari](https://github.com/manishtiwari2) owns and maintains System Design Lab. It builds on the [original MIT-licensed System Design Mastery project](https://github.com/mannietech15/system-design-mastery) by Mannie (Manasseh) and its contributors.
 
 <details>
 <summary>Original project contributors</summary>
