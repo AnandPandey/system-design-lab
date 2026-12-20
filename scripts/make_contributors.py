@@ -1,4 +1,4 @@
-"""Generate one small SVG card per contributor for the README: a round avatar and their name.
+"""Generate SVG cards for original project contributors listed in CREDITS.md.
 
 Usage (from the repo root):   python scripts/make_contributors.py
 
