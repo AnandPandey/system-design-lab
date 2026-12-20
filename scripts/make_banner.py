@@ -187,6 +187,8 @@ scene.append(f'<text x="58" y="166" font-size="23" fill="{TEXT}">'
 CHAPTERS = sum(1 for p in Path(__file__).resolve().parent.parent.glob("[0-9][0-9]-*") if p.is_dir())
 scene.append(f'<text x="58" y="198" font-size="16" fill="{MUTED}">{CHAPTERS} runnable chapters / '
              'standard library only / every number comes from a real run</text>')
+scene.append(f'<text x="1220" y="166" text-anchor="end" font-size="18" fill="{TEAL}">'
+             'Maintained by Manish Tiwari</text>')
 scene.append(f'<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse">'
              f'<circle cx="11" cy="11" r="1.1" fill="{GRID}"/></pattern></defs>')
 scene.append(f'<rect x="40" y="222" width="1200" height="372" rx="14" fill="{PANEL}" '
@@ -327,7 +329,7 @@ for start, end, text in events:
 
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" '
        f'viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
-       'aria-label="system-design-mastery: learn system design by running it. An animated '
+       'aria-label="System Design Mastery, maintained by Manish Tiwari. An animated '
        'system built from the chapters: clients, a rate limiter, a load balancer, API servers, '
        'an LRU cache, a sharded hash ring, and a queue with a worker.">',
        "<title>system-design-mastery</title>",
