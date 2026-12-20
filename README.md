@@ -168,7 +168,9 @@ Corrections, new chapters and translations are welcome. Read [CONTRIBUTING.md](C
 
 Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](https://github.com/manishtiwari2) through his GitHub profile. Contributions can be submitted as pull requests to [this repository](https://github.com/manishtiwari2/system-design-mastery).
 
-## Contributors
+## Maintainer and credits
+
+[Manish Tiwari](https://github.com/manishtiwari2) owns and maintains this edition of System Design Mastery. It builds on the [original MIT-licensed project](https://github.com/mannietech15/system-design-mastery) by Mannie (Manasseh) and its contributors.
 
 <p align="left">
   <a href="https://github.com/mannietech15"><img src="assets/contributors/mannietech15.svg" width="136" alt="Manasseh"></a>
