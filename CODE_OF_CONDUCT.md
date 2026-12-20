@@ -9,5 +9,5 @@ This repo is for learning, and people learn best where it's safe to be wrong.
   or anywhere you represent this project.
 
 If someone breaks these rules, or you feel unsafe, email the maintainer at the address on
-[@mannietech15's GitHub profile](https://github.com/mannietech15). Reports are kept private.
+[Manish Tiwari's GitHub profile](https://github.com/manishtiwari2). Reports are kept private.
 The maintainer may edit or delete comments, and block anyone who keeps breaking these rules.
