@@ -20,6 +20,8 @@
 
 ## Start in 30 seconds
 
+[First-hour guide](START_HERE.md) · [4-week study plan](STUDY_PLAN.md) · [Mock interviews](interviews/) · [End-to-end designs](designs/) · [Cheat sheet](CHEATSHEET.md)
+
 ```bash
 git clone https://github.com/manishtiwari2/system-design-mastery.git
 cd system-design-mastery/03-consistent-hashing
