@@ -20,7 +20,7 @@ You run a cache on 4 servers, and each key goes to server `hash(key) % 4`. Traff
 **Write down your guess:** what share of the keys now live on a different server, and have to be fetched from the database again? Then guess again for a **hash ring**, the alternative the chapter builds.
 
 ```bash
-cd 03-consistent-hashing && python demo.py && cd ..
+python learn.py demo 03
 ```
 
 Then read [chapter 03](03-consistent-hashing/) down to "Run it". It explains why one formula reshuffles almost everything and the other moves only what it must, and why Python's own `hash()` would make two app servers disagree about where a key lives.
