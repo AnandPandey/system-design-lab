@@ -32,7 +32,7 @@ A shop calls a payment API. The charge goes through, but the reply is lost on th
 **Write down your guess:** out of many such payments, how many customers get charged twice? And what's the smallest change to the request that makes the answer zero?
 
 ```bash
-cd 13-idempotency-and-retries && python demo.py && cd ..
+python learn.py demo 13
 ```
 
 Then read [chapter 13](13-idempotency-and-retries/). Its third part is a second surprise: 1,000 clients that all retry after the same delay hit the server in the same instant, and a little randomness (jitter) spreads them out.
