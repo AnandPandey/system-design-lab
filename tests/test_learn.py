@@ -38,5 +38,14 @@ class LearnTest(unittest.TestCase):
         self.assertIn("Unknown lesson", stderr.getvalue())
         run.assert_not_called()
 
+    @mock.patch.object(learn, "run")
+    def test_tests_propagate_failure_and_continue(self, run: mock.Mock) -> None:
+        run.side_effect = [1, 0, 0]
+        paths = list(learn.lessons().values())[:2]
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(learn.test(paths, include_repo=True), 1)
+        self.assertEqual(run.call_count, 3)
+
+
 if __name__ == "__main__":
     unittest.main()
