@@ -44,7 +44,7 @@ Every interview has a moment where you're asked how big the system is. Here's th
 **Write down your guess:** a server that's 50% busy makes each request take about 2 times its actual work, because some requests wait in a queue. At 95% busy, is it about 3 times, 6 times or 16 times?
 
 ```bash
-cd 26-capacity-estimation && python demo.py && cd ..
+python learn.py demo 26
 ```
 
 Then read [chapter 26](26-capacity-estimation/). It turns "100 million links a month" into a server count in five steps of arithmetic, and checks each rule of thumb against a simulation instead of taking it on trust.
