@@ -4,7 +4,7 @@
 
 **Maintained by [Manish Tiwari](https://github.com/manishtiwari2)**
 
-[![CI](https://github.com/mannietech15/system-design-mastery/actions/workflows/ci.yml/badge.svg)](https://github.com/mannietech15/system-design-mastery/actions/workflows/ci.yml)
+[![CI](https://github.com/manishtiwari2/system-design-mastery/actions/workflows/ci.yml/badge.svg)](https://github.com/manishtiwari2/system-design-mastery/actions/workflows/ci.yml)
 
 **Most system design resources tell you how things work. This one lets you run them.**
 
