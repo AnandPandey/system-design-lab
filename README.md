@@ -21,7 +21,7 @@
 ## Start in 30 seconds
 
 ```bash
-git clone https://github.com/mannietech15/system-design-mastery.git
+git clone https://github.com/manishtiwari2/system-design-mastery.git
 cd system-design-mastery/03-consistent-hashing
 python demo.py          # watch it work
 python -m unittest      # see what it guarantees
