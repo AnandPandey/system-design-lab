@@ -170,4 +170,4 @@ Build these yourself in the chapter's code, then run `python challenges.py`. Its
 - Nginx, [ngx_http_limit_req_module](https://nginx.org/en/docs/http/ngx_http_limit_req_module.html): leaky bucket limiting.
 - Redis, [Scripting with Lua](https://redis.io/docs/latest/develop/programmability/eval-intro/): atomic script execution.
 - [RFC 6585 §4](https://www.rfc-editor.org/rfc/rfc6585#section-4): `429 Too Many Requests`. [RFC 9110 §10.2.3](https://www.rfc-editor.org/rfc/rfc9110#section-10.2.3): `Retry-After`.
-- [Throt](https://github.com/mannietech15/throt): a fuller rate-limiting engine by this repo's author.
+- [Throt](https://github.com/mannietech15/throt): a fuller rate-limiting engine by the original project creator.
