@@ -107,7 +107,9 @@ class StoreTest(unittest.TestCase):
         store = self.reopen(store)
         self.assertIn(store.data, ({"k": "old"}, {"k": "new"}))  # its outcome was never known
         store.set("other", "x")
-        self.assertEqual(self.reopen(store).data["other"], "x")
+        store = self.reopen(store)
+        self.assertEqual(store.data["other"], "x")
+        store.close()
 
     def test_damage_in_the_middle_refuses_to_start_and_deletes_nothing(self) -> None:
         store = KeyValueStore(self.dir, sync=False)
