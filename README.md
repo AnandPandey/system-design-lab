@@ -24,9 +24,9 @@
 
 ```bash
 git clone https://github.com/manishtiwari2/system-design-mastery.git
-cd system-design-mastery/03-consistent-hashing
-python demo.py          # watch it work
-python -m unittest      # see what it guarantees
+cd system-design-mastery
+python learn.py demo 03     # watch consistent hashing in action
+python learn.py test 03     # run the chapter tests
 ```
 
 ![Animated recording of chapter 03's demo](assets/demos/03-consistent-hashing.svg)
