@@ -15,6 +15,8 @@ Study 24 core chapters in 4 weeks, followed by four additional chapters and the 
 
 Then review your [flashcards](#flashcards) for the day: about 10 minutes.
 
+After each mock interview, complete the [self-review checklist](interviews/README.md#review-your-answer) and revisit the chapters where you struggled.
+
 ## Week 1: Handling traffic
 
 - [ ] **Day 1: [01 Rate Limiter](01-rate-limiter/).** Why a token bucket allows a burst that a sliding window refuses, and which one you'd pick.
