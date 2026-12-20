@@ -7,7 +7,7 @@ Guessing first is the point. A number you predicted and got wrong is one you'll 
 All you need is Python 3.11 or newer, and nothing to install:
 
 ```bash
-git clone https://github.com/mannietech15/system-design-mastery.git
+git clone https://github.com/manishtiwari2/system-design-mastery.git
 cd system-design-mastery
 ```
 
