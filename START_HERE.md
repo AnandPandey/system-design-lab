@@ -77,4 +77,4 @@ Then pick the route that fits you:
 - **The night before:** the [cheat sheet](CHEATSHEET.md), and `python quiz.py` for 10 random questions.
 - **Just curious:** the [chapter list](README.md#the-chapters). Raft ([chapter 18](18-raft-consensus/)) is the deep end: 200 randomized crash-and-partition runs, checked for safety.
 
-Found a number that looks wrong, or a demo that's too simple to be honest? [Open an issue](https://github.com/mannietech15/system-design-mastery/issues). Corrections are fixed and credited.
+Found a number that looks wrong, or a demo that needs improvement? Contact [Manish Tiwari](https://github.com/manishtiwari2) or submit a pull request. Corrections are fixed and credited.
