@@ -23,5 +23,11 @@ class LearnTest(unittest.TestCase):
         self.assertEqual(learn.resolve_lesson("03-consistent-hashing", available),
                          ROOT / "03-consistent-hashing")
 
+    @mock.patch.object(learn, "run")
+    def test_demo_runs_from_the_chapter_directory(self, run: mock.Mock) -> None:
+        run.return_value = 0
+        self.assertEqual(learn.main(["demo", "03"]), 0)
+        run.assert_called_once_with(["demo.py"], ROOT / "03-consistent-hashing")
+
 if __name__ == "__main__":
     unittest.main()
