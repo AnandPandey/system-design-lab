@@ -33,18 +33,10 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       # Deliberately no "pip install" step: if anything needs one, CI should fail.
-      - name: Run every chapter's and design's tests
-        shell: bash  # bash exists on all three runners, so one script works everywhere
-        run: |
-          for chapter in [0-9][0-9]-*/ designs/[0-9][0-9]-*/; do
-            echo "::group::$chapter"
-            (cd "$chapter" && python -m unittest -v) || exit 1
-            echo "::endgroup::"
-          done
+      - name: Run chapter, design and repository tests
+        run: python learn.py test
       - name: README demo output matches a real run
         run: python scripts/check_readme_output.py
-      - name: Quiz and repo-level tests
-        run: python -m unittest discover tests
       - name: Terminal recordings match a real run
         run: python scripts/make_terminal_svg.py --check
       - name: '"Predict, then run" answers match a real run'
