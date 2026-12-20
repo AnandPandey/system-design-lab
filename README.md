@@ -41,6 +41,22 @@ Then run `python learn.py demo 03` in its terminal.
 
 **Have an hour?** [START_HERE.md](START_HERE.md) is a guided first hour: four demos, and a question to answer before each one, so you find out what you actually expected.
 
+## Project commands
+
+Run these commands from the repository root using Python 3.11 or newer. No packages are required.
+
+| Command | Purpose |
+|---|---|
+| `python learn.py list` | Browse the chapters and complete designs |
+| `python learn.py demo 03` | Run a chapter demo by number |
+| `python learn.py demo designs/01` | Run the complete URL shortener design |
+| `python learn.py test 03` | Test a single chapter |
+| `python learn.py test` | Run all chapter, design and repository tests |
+| `python learn.py check` | Run tests and validate documentation and generated recordings |
+| `python quiz.py 03` | Practice the chapter questions |
+
+You can also run `python demo.py` and `python -m unittest` directly inside any chapter or design folder.
+
 ## The chapters
 
 ### Part 1 · Handling traffic
