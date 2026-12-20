@@ -56,7 +56,7 @@ The chapters are building blocks. A [design](designs/) wires several together an
 **Write down your guess:** which one falls behind when a few users have thousands of followers, and is there a way to get the good half of each?
 
 ```bash
-cd designs/04-news-feed && python demo.py && cd ../..
+python learn.py demo designs/04
 ```
 
 Then read [Design 04](designs/04-news-feed/). It imports two chapters unchanged (a queue and a cache), and its last line checks that all three strategies show every user the same timeline.
