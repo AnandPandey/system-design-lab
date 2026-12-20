@@ -166,7 +166,7 @@ The best way to learn any chapter: change one constant in `demo.py`, predict the
 
 Corrections, new chapters and translations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: every chapter follows the same structure, and CI checks that README output matches a real run.
 
-Questions, ideas or something you built on a chapter? Start a thread in [Discussions](https://github.com/mannietech15/system-design-mastery/discussions). Found a wrong number or a broken demo? [Open an issue](https://github.com/mannietech15/system-design-mastery/issues).
+Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](https://github.com/manishtiwari2) through his GitHub profile. Contributions can be submitted as pull requests to [this repository](https://github.com/manishtiwari2/system-design-mastery).
 
 ## Contributors
 
