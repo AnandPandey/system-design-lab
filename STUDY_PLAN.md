@@ -1,6 +1,6 @@
 # The 4-week study plan
 
-Chapters 01 to 24 in 4 weeks: one chapter a day for six days, then a full mock interview on day 7. Each week ends with a 45-minute mock interview, and every mock is placed after the chapters it draws on.
+Study 24 core chapters in 4 weeks, followed by four additional chapters and the remaining mock interviews. Each week has six chapter days and one interview practice day. Before your first mock interview, review [Capacity Estimation](26-capacity-estimation/) and keep [NUMBERS.md](NUMBERS.md) available.
 
 **Track your progress.** Fork the repo, then tick the boxes in your fork as you go: open this file on GitHub, click the pencil, change `[ ]` to `[x]` and commit. Your fork becomes a record of what you've studied.
 
