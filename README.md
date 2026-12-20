@@ -21,7 +21,7 @@
 ## Start in 30 seconds
 
 ```bash
-git clone https://github.com/mannietech15/system-design-mastery.git
+git clone https://github.com/manishtiwari2/system-design-mastery.git
 cd system-design-mastery/03-consistent-hashing
 python demo.py          # watch it work
 python -m unittest      # see what it guarantees
@@ -33,7 +33,7 @@ That's chapter 03's real output: adding a server moves 80% of keys with `hash % 
 
 No Python on this machine? Open the repo in your browser instead, with Python ready (needs a GitHub account):
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/mannietech15/system-design-mastery)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/manishtiwari2/system-design-mastery)
 
 Then run `cd 03-consistent-hashing && python demo.py` in its terminal.
 
