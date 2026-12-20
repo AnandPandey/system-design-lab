@@ -20,7 +20,7 @@ You run a cache on 4 servers, and each key goes to server `hash(key) % 4`. Traff
 **Write down your guess:** what share of the keys now live on a different server, and have to be fetched from the database again? Then guess again for a **hash ring**, the alternative the chapter builds.
 
 ```bash
-cd 03-consistent-hashing && python demo.py && cd ..
+python learn.py demo 03
 ```
 
 Then read [chapter 03](03-consistent-hashing/) down to "Run it". It explains why one formula reshuffles almost everything and the other moves only what it must, and why Python's own `hash()` would make two app servers disagree about where a key lives.
@@ -32,7 +32,7 @@ A shop calls a payment API. The charge goes through, but the reply is lost on th
 **Write down your guess:** out of many such payments, how many customers get charged twice? And what's the smallest change to the request that makes the answer zero?
 
 ```bash
-cd 13-idempotency-and-retries && python demo.py && cd ..
+python learn.py demo 13
 ```
 
 Then read [chapter 13](13-idempotency-and-retries/). Its third part is a second surprise: 1,000 clients that all retry after the same delay hit the server in the same instant, and a little randomness (jitter) spreads them out.
@@ -44,7 +44,7 @@ Every interview has a moment where you're asked how big the system is. Here's th
 **Write down your guess:** a server that's 50% busy makes each request take about 2 times its actual work, because some requests wait in a queue. At 95% busy, is it about 3 times, 6 times or 16 times?
 
 ```bash
-cd 26-capacity-estimation && python demo.py && cd ..
+python learn.py demo 26
 ```
 
 Then read [chapter 26](26-capacity-estimation/). It turns "100 million links a month" into a server count in five steps of arithmetic, and checks each rule of thumb against a simulation instead of taking it on trust.
@@ -56,7 +56,7 @@ The chapters are building blocks. A [design](designs/) wires several together an
 **Write down your guess:** which one falls behind when a few users have thousands of followers, and is there a way to get the good half of each?
 
 ```bash
-cd designs/04-news-feed && python demo.py && cd ../..
+python learn.py demo designs/04
 ```
 
 Then read [Design 04](designs/04-news-feed/). It imports two chapters unchanged (a queue and a cache), and its last line checks that all three strategies show every user the same timeline.
