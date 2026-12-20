@@ -11,7 +11,7 @@ git clone https://github.com/manishtiwari2/system-design-mastery.git
 cd system-design-mastery
 ```
 
-No Python here? Open the repo in [GitHub Codespaces](https://codespaces.new/mannietech15/system-design-mastery) and use its terminal.
+No Python here? Open the repo in [GitHub Codespaces](https://codespaces.new/manishtiwari2/system-design-mastery) and use its terminal.
 
 ## Stop 1: adding a server (10 minutes)
 
