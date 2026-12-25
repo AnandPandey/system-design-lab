@@ -41,7 +41,7 @@ class QuestionBankTest(unittest.TestCase):
 
 
 class QuizRunTest(unittest.TestCase):
-    def play(self, selection: str, right: bool) -> tuple[int, int]:
+    def play(self, selection: str, right: bool, **options: int) -> tuple[int, int]:
         pending: list[str] = []
 
         def say(text: str) -> None:
@@ -51,7 +51,8 @@ class QuizRunTest(unittest.TestCase):
                 answer = question[3] if right else (question[3] + 1) % 4
                 pending.append(quiz.LETTERS[answer])
 
-        return quiz.run(selection, random.Random(1), ask_input=lambda _: pending.pop(0), say=say)
+        return quiz.run(selection, random.Random(1), ask_input=lambda _: pending.pop(0), say=say,
+                        **options)
 
     def test_all_right_scores_full_marks(self) -> None:
         self.assertEqual(self.play("03", right=True), (4, 4))
@@ -65,6 +66,28 @@ class QuizRunTest(unittest.TestCase):
     def test_unknown_chapter_raises(self) -> None:
         with self.assertRaises(ValueError):
             quiz.run("99", random.Random(1))
+
+    def test_count_sets_the_number_of_random_questions(self) -> None:
+        for count in (1, 3, len(quiz.QUESTIONS)):
+            with self.subTest(count=count):
+                self.assertEqual(self.play("random", right=True, count=count), (count, count))
+
+    def test_count_outside_the_question_bank_raises_before_asking_anything(self) -> None:
+        asked: list[str] = []
+        for count in (0, -1, len(quiz.QUESTIONS) + 1):
+            with self.subTest(count=count):
+                with self.assertRaises(ValueError):
+                    quiz.run("random", random.Random(1), ask_input=lambda _: "a",
+                             say=asked.append, count=count)
+        self.assertEqual(asked, [])
+
+    def test_parse_count_accepts_only_plain_whole_numbers(self) -> None:
+        self.assertEqual(quiz.parse_count("5"), 5)
+        self.assertEqual(quiz.parse_count("05"), 5)
+        for text in ("", "abc", "-3", "3.5", " 5", "5 ", "\u0663"):  # last one: Arabic-Indic 3
+            with self.subTest(text=text):
+                with self.assertRaises(ValueError):
+                    quiz.parse_count(text)
 
 
 class QuizCliTest(unittest.TestCase):
@@ -111,6 +134,60 @@ class QuizCliTest(unittest.TestCase):
                     with mock.patch.object(quiz, "run") as run:
                         quiz.main()
                 self.assertEqual(run.call_args.args[0], selection)
+
+    def run_main(self, *args: str) -> tuple[mock.MagicMock, int | None, str]:
+        """Run quiz.main() with these arguments; return the mocked run, exit code and output."""
+        buf = io.StringIO()
+        code = None
+        with mock.patch.object(sys, "argv", ["quiz.py", *args]):
+            with mock.patch.object(quiz, "run") as run:
+                with contextlib.redirect_stdout(buf):
+                    try:
+                        quiz.main()
+                    except SystemExit as exit_:
+                        code = exit_.code
+        return run, code, buf.getvalue()
+
+    def test_count_flag_asks_that_many_random_questions(self) -> None:
+        run, code, _ = self.run_main("--count", "5")
+        self.assertIsNone(code)
+        self.assertEqual(run.call_args.args[0], "random")
+        self.assertEqual(run.call_args.kwargs["count"], 5)
+
+    def test_without_count_the_default_of_ten_is_used(self) -> None:
+        run, _, _ = self.run_main()
+        self.assertEqual(run.call_args.args[0], "random")
+        self.assertEqual(run.call_args.kwargs["count"], 10)
+
+    def test_invalid_count_is_a_usage_error_and_no_question_is_asked(self) -> None:
+        too_big = str(len(quiz.QUESTIONS) + 1)
+        for value in ("0", "-1", "abc", "2.5", "", too_big):
+            with self.subTest(value=value):
+                buf = io.StringIO()
+                with mock.patch.object(sys, "argv", ["quiz.py", "--count", value]):
+                    with mock.patch.object(quiz, "ask") as ask:  # the real run() is used here
+                        with contextlib.redirect_stdout(buf):
+                            with self.assertRaises(SystemExit) as ctx:
+                                quiz.main()
+                self.assertEqual(ctx.exception.code, 2)
+                ask.assert_not_called()
+                self.assertIn("--count", buf.getvalue())
+                self.assertIn("--help", buf.getvalue())
+
+    def test_count_without_a_number_is_a_usage_error(self) -> None:
+        run, code, output = self.run_main("--count")
+        self.assertEqual(code, 2)
+        run.assert_not_called()
+        self.assertIn("--count", output)
+
+    def test_count_cannot_be_combined_with_a_chapter_or_another_flag(self) -> None:
+        for args in (["--count", "5", "03"], ["03", "--count", "5"], ["--count", "5", "all"],
+                     ["--count", "5", "--count", "6"], ["--help", "--count", "5"]):
+            with self.subTest(args=args):
+                run, code, output = self.run_main(*args)
+                self.assertEqual(code, 2)
+                run.assert_not_called()
+                self.assertIn("--help", output)
 
     def test_extra_argument_is_rejected_before_the_quiz_starts(self) -> None:
         for args in (["03", "unexpected"], ["--help", "extra"]):
