@@ -173,8 +173,9 @@ Combine the chapter implementations into complete services and observe their beh
 ## Test yourself
 
 ```bash
-python quiz.py        # 10 random questions across all chapters
-python quiz.py 03     # every question for one chapter
+python quiz.py              # 10 random questions across all chapters
+python quiz.py --count 5    # 5 random questions instead (1 up to the whole quiz)
+python quiz.py 03           # every question for one chapter
 ```
 
 A 112-question multiple-choice quiz (4 per chapter, separate from the 224 interview questions), each with an explanation and the chapter to reread if you miss it. Every chapter also has two hands-on challenges: build the feature, then run `python challenges.py` to check it.
